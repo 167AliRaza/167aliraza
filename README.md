@@ -47,6 +47,12 @@ I'm an **AI & Automation Developer** specializing in **LLM-based agents**, **Ret
       <p>Business operations automated end-to-end with n8n and Make.com — third-party API integrations, lead handling, notifications, and reporting.</p>
     </td>
   </tr>
+  <tr>
+    <td colspan="3" valign="top">
+      <h3>🔍 Technical SEO &amp; Client Acquisition</h3>
+      <p>Technical SEO, content/blog automation and outreach systems that turn search visibility into bookings and leads — including SEO work for a med spa (Harmony Med Spa) and blog automation for Energybits.</p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -113,6 +119,15 @@ I'm an **AI & Automation Developer** specializing in **LLM-based agents**, **Ret
 
 ---
 
+## 🛠️ Recent Work
+
+- 🎬 **[video-tool-API](https://github.com/167AliRaza/video-tool-API)** — Python API for a video tool that adjusts playback speed while compressing video, with a TypeScript frontend ([video-tool](https://github.com/167AliRaza/video-tool)).
+- 🏠 **[Agent-for-HouseIntel](https://github.com/167AliRaza/Agent-for-HouseIntel)** — Python AI agent built for HouseIntel.
+- 🧾 **[ServicesAgent](https://github.com/167AliRaza/ServicesAgent)** — Python services agent.
+- 📈 **Energybits SEO & blog automation** — SEO and automated blog/content workflows, with a TypeScript dashboard ([EnergybitsDashboard](https://github.com/167AliRaza/EnergybitsDashboard)).
+
+---
+
 ## 💼 Experience
 
 ### Automation and SEO Developer — CodeSquad, Lahore
@@ -168,7 +183,7 @@ I'm an **AI & Automation Developer** specializing in **LLM-based agents**, **Ret
 
 ## 🤝 Let's Connect
 
-I'm always open to collaborating on interesting AI projects, discussing LLM engineering, or exploring new opportunities.
+I'm open to **remote roles and freelance projects** in AI agents, RAG systems, workflow automation and technical SEO — and always happy to collaborate on interesting AI projects or discuss LLM engineering.
 
 <div align="center">
 
