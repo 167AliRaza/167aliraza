@@ -20,10 +20,12 @@
 
 > *"Building intelligent systems that think, retrieve, and respond — one pipeline at a time."*
 
-I'm an **AI & Automation Developer** specializing in **LLM-based agents**, **Retrieval-Augmented Generation (RAG)** systems, and **automated workflows**. I design scalable APIs with FastAPI, build agentic workflows using LangGraph and modern agent SDKs, and automate business operations with n8n and Make.com.
+I'm an **AI & Automation Developer** who builds systems businesses actually run on: **LLM agents** that answer from your own data, **RAG pipelines** with structured retrieval, and **n8n/Make automations** that remove manual work end to end. My backend core is **Python + FastAPI** (LangGraph, LangChain, OpenAI Agent SDK, Google ADK), and I pair it with **technical SEO and client-acquisition systems** — because a great product still needs to be found, and visibility should turn into bookings and leads, not just traffic.
 
 - 🔭 Currently an **Automation and SEO Developer at CodeSquad**, Lahore — building AI agents, RAG systems, and workflow automations, plus technical SEO and client-acquisition systems
-- 🤖 Passionate about **LLM orchestration**, **agentic workflows**, and **semantic search**
+- 🤖 Focused on **LLM orchestration**, **agentic workflows**, and **semantic search** that ships to production
+- 📈 SEO + outreach proof: med spa SEO (Harmony Med Spa) and blog/content automation (Energybits)
+- 🌍 Open to **remote roles and freelance projects** — AI agents, automation, technical SEO
 - 🧩 Love turning complex AI concepts into clean, maintainable backend systems
 - 📚 Continuously leveling up in **multi-agent systems** and **cloud-native AI**
 - 🎓 BS Information Technology — **Government College University Faisalabad** (2021–2025)
@@ -36,15 +38,15 @@ I'm an **AI & Automation Developer** specializing in **LLM-based agents**, **Ret
   <tr>
     <td width="33%" valign="top">
       <h3>🤖 AI Agents & RAG</h3>
-      <p>Agentic workflows and chatbots with LangGraph, LangChain, OpenAI Agent SDK and Google ADK — grounded in your data with vector search and structured retrieval.</p>
+      <p>AI agents and chatbots that answer from your data — LangGraph, LangChain, OpenAI Agent SDK, Google ADK, vector search and structured retrieval, with persistent threaded conversations.</p>
     </td>
     <td width="33%" valign="top">
       <h3>⚡ Backend & APIs</h3>
-      <p>Production REST APIs with Python and FastAPI — JWT auth, streaming responses, background processing, and MongoDB/PostgreSQL persistence.</p>
+      <p>Production APIs businesses depend on — Python/FastAPI, JWT auth, SSE streaming, background indexing/processing, MongoDB/PostgreSQL, Docker.</p>
     </td>
     <td width="33%" valign="top">
       <h3>🔁 Workflow Automation</h3>
-      <p>Business operations automated end-to-end with n8n and Make.com — third-party API integrations, lead handling, notifications, and reporting.</p>
+      <p>Operations automated end to end with n8n and Make.com — API integrations, lead capture and follow-up, notifications, reporting, and content pipelines.</p>
     </td>
   </tr>
   <tr>
