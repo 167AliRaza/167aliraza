@@ -154,7 +154,7 @@ I'm an **AI & Automation Developer** who builds systems businesses actually run 
 
 | Certificate | Institution | Year |
 |---|---|---|
-| ☁️ Cloud-Native Applied AI Agentic | S.M.I.T | 2024–25 |
+| ☁️ Cloud Native Applied AI Developer | S.M.I.T | 2024–25 |
 | 🤖 Agentic AI and AI Agents: A Primer for Leaders | Vanderbilt University | 2025 |
 | 🧩 AI Agents: From Prompts to Multi-Agent Systems | UC Davis | 2025 |
 
