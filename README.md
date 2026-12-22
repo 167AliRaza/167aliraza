@@ -2,13 +2,14 @@
 
 # Hey, I'm Ali Raza 👋
 
-### AI & Automation Developer · LLM Agents · RAG Systems · Workflow Automation
+### AI & Automation Developer | LLM Agents, RAG & FastAPI | n8n/Make Workflows, Technical SEO & Client Acquisition Systems
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=640&lines=AI+%26+Automation+Developer;I+build+LLM+Agents+%26+RAG+Systems;I+automate+workflows+with+n8n+%26+Make.com;Python+%7C+FastAPI+%7C+LangGraph+%7C+LangChain)](https://github.com/167aliraza)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/167aliraza)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/167aliraza)
 [![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:167aliraza@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ali_raza.ai)
 [![Website](https://img.shields.io/badge/Website-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aliraza.codes)
 
 </div>
@@ -21,7 +22,7 @@
 
 I'm an **AI & Automation Developer** specializing in **LLM-based agents**, **Retrieval-Augmented Generation (RAG)** systems, and **automated workflows**. I design scalable APIs with FastAPI, build agentic workflows using LangGraph and modern agent SDKs, and automate business operations with n8n and Make.com.
 
-- 🔭 Currently an **Automation Developer at CodeSquad**, Lahore — building AI agents, RAG systems, and workflow automations
+- 🔭 Currently an **Automation and SEO Developer at CodeSquad**, Lahore — building AI agents, RAG systems, and workflow automations, plus technical SEO and client-acquisition systems
 - 🤖 Passionate about **LLM orchestration**, **agentic workflows**, and **semantic search**
 - 🧩 Love turning complex AI concepts into clean, maintainable backend systems
 - 📚 Continuously leveling up in **multi-agent systems** and **cloud-native AI**
@@ -114,12 +115,13 @@ I'm an **AI & Automation Developer** specializing in **LLM-based agents**, **Ret
 
 ## 💼 Experience
 
-### Automation Developer — CodeSquad, Lahore
+### Automation and SEO Developer — CodeSquad, Lahore
 📅 *May 2026 – Present*
 
 - 🤖 Build **LLM-based agents** and RAG systems for business operations
 - 🔁 Design automated workflows and third-party API integrations with **n8n** and **Make.com**
 - ⚡ Develop production APIs and AI services with **Python** and **FastAPI**
+- 🔍 Run **technical SEO** and outreach/client-acquisition systems that turn visibility into leads
 
 ### AI Software Developer — RankSol, Faisalabad
 📅 *September 2025 – March 2026*
